@@ -19,22 +19,16 @@
     <ClCompile Include="C:\KamataEngine\Adapter\Novice.cpp">
       <Filter>KamataEngine\Adapter</Filter>
     </ClCompile>
-    <ClCompile Include="..\..\PG3_StatePattern_Exercise\main.cpp">
+    <ClCompile Include="ICommand.cpp">
       <Filter>KamataEngine</Filter>
     </ClCompile>
-    <ClCompile Include="..\..\PG3_StatePattern_Exercise\ClearScene.cpp">
+    <ClCompile Include="Player.cpp">
       <Filter>KamataEngine</Filter>
     </ClCompile>
-    <ClCompile Include="..\..\PG3_StatePattern_Exercise\GameManager.cpp">
+    <ClCompile Include="InPutHandler.cpp">
       <Filter>KamataEngine</Filter>
     </ClCompile>
-    <ClCompile Include="..\..\PG3_StatePattern_Exercise\IScene.cpp">
-      <Filter>KamataEngine</Filter>
-    </ClCompile>
-    <ClCompile Include="..\..\PG3_StatePattern_Exercise\StageScene.cpp">
-      <Filter>KamataEngine</Filter>
-    </ClCompile>
-    <ClCompile Include="..\..\PG3_StatePattern_Exercise\TitleScene.cpp">
+    <ClCompile Include="main.cpp">
       <Filter>KamataEngine</Filter>
     </ClCompile>
   </ItemGroup>
@@ -120,10 +114,8 @@
     <ClInclude Include="C:\KamataEngine\DirectXGame\2d\ImGuiManager.h">
       <Filter>KamataEngine\Include</Filter>
     </ClInclude>
-    <ClInclude Include="..\..\PG3_StatePattern_Exercise\ClearScene.h" />
-    <ClInclude Include="..\..\PG3_StatePattern_Exercise\GameManager.h" />
-    <ClInclude Include="..\..\PG3_StatePattern_Exercise\IScene.h" />
-    <ClInclude Include="..\..\PG3_StatePattern_Exercise\StageScene.h" />
-    <ClInclude Include="..\..\PG3_StatePattern_Exercise\TitleScene.h" />
+    <ClInclude Include="ICommand.h" />
+    <ClInclude Include="Player.h" />
+    <ClInclude Include="InPutHandler.h" />
   </ItemGroup>
 </Project>

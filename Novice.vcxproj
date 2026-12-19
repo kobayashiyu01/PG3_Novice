@@ -186,20 +186,13 @@ copy "$(WindowsSdkDir)bin\$(TargetPlatformVersion)\x64\dxil.dll" "$(TargetDir)dx
     </Manifest>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="..\..\PG3_StatePattern_Exercise\ClearScene.cpp" />
-    <ClCompile Include="..\..\PG3_StatePattern_Exercise\GameManager.cpp" />
-    <ClCompile Include="..\..\PG3_StatePattern_Exercise\IScene.cpp" />
-    <ClCompile Include="..\..\PG3_StatePattern_Exercise\main.cpp" />
-    <ClCompile Include="..\..\PG3_StatePattern_Exercise\StageScene.cpp" />
-    <ClCompile Include="..\..\PG3_StatePattern_Exercise\TitleScene.cpp" />
     <ClCompile Include="C:\KamataEngine\Adapter\Novice.cpp" />
+    <ClCompile Include="ICommand.cpp" />
+    <ClCompile Include="InPutHandler.cpp" />
+    <ClCompile Include="main.cpp" />
+    <ClCompile Include="Player.cpp" />
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="..\..\PG3_StatePattern_Exercise\ClearScene.h" />
-    <ClInclude Include="..\..\PG3_StatePattern_Exercise\GameManager.h" />
-    <ClInclude Include="..\..\PG3_StatePattern_Exercise\IScene.h" />
-    <ClInclude Include="..\..\PG3_StatePattern_Exercise\StageScene.h" />
-    <ClInclude Include="..\..\PG3_StatePattern_Exercise\TitleScene.h" />
     <ClInclude Include="..\DirectXGame\3d\Camera.h" />
     <ClInclude Include="C:\KamataEngine\DirectXGame\base\StringUtility.h" />
     <ClInclude Include="C:\KamataEngine\DirectXGame\math\Matrix4x4.h" />
@@ -227,6 +220,9 @@ copy "$(WindowsSdkDir)bin\$(TargetPlatformVersion)\x64\dxil.dll" "$(TargetDir)dx
     <ClInclude Include="C:\KamataEngine\DirectXGame\input\Input.h" />
     <ClInclude Include="C:\KamataEngine\DirectXGame\scene\GameScene.h" />
     <ClInclude Include="C:\KamataEngine\Adapter\Novice.h" />
+    <ClInclude Include="ICommand.h" />
+    <ClInclude Include="InPutHandler.h" />
+    <ClInclude Include="Player.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
